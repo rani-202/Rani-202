@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst | Turning Data into Insights
 
-I'm an aspiring Data Analyst passionate about exploring data, identifying trends, and transforming raw data into meaningful insights that support business decisions.
+I turn raw data into meaningful insights by uncovering patterns, identifying trends, and translating complex information into actionable insights that drive smarter business decisions.
 
 ### 🚀 Currently Working On
 - Strengthening SQL and Python skills.
@@ -23,5 +23,5 @@ I'm an aspiring Data Analyst passionate about exploring data, identifying trends
 Data Cleaning | Exploratory Data Analysis (EDA) | Data Visualization | Dashboard Development | Analytical Thinking
 
 ### 🤝 Connect With Me
-- **LinkedIn:** [Your LinkedIn URL](https://www.linkedin.com/in/reddy-rani-y-8a194328a/)
-- **Email:** [Your Email](mailto:reddyrani1605@gmail.com)
+- **LinkedIn:** [LinkedIn ](https://www.linkedin.com/in/reddy-rani-y-8a194328a/)
+- **Email:** [Email](mailto:reddyrani1605@gmail.com)
